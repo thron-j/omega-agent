@@ -1,0 +1,20 @@
+# Omega Agent Requirements
+# Core dependencies
+psutil>=5.9.0
+requests>=2.28.0
+cryptography>=37.0.2
+PyYAML>=6.0
+flask>=2.1.2  # For web interface
+
+# Platform-specific dependencies
+# Windows-only dependencies
+pywin32>=303; sys_platform == 'win32'
+
+# Optional dependencies (recommended)
+yara-python>=4.2.0  # For memory scanning
+netifaces>=0.11.0   # For network interface detection
+scapy>=2.4.5        # For network scanning
+
+# ML dependencies (only if ML models are used)
+onnxruntime>=1.10.0
+numpy>=1.22.0
