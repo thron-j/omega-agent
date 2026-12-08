@@ -48,7 +48,7 @@ Working prototype. Baseline + comms + peer mesh are functional; the model update
 ## Getting started
 
 ```bash
-git clone https://github.com/<username>/omega-agent.git
+git clone https://github.com/thron-j/omega-agent.git
 cd omega-agent
 pip install -r requirements.txt
 # Configure your coordinator endpoint in config.yml (template provided in source)
