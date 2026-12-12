@@ -2,6 +2,8 @@
 
 An autonomous defensive endpoint agent — maintains its own behavioral baseline, talks to peers in a mesh, pulls signed model updates, and reports health back to a coordinator.
 
+**Community:** [Join the JE Horizon Discord][je-horizon-discord] for questions, benchmarks, and early access.
+
 ## Why this exists
 
 Most endpoint agents are dumb collectors. Omega is an experiment in giving the endpoint enough autonomy to:
@@ -68,3 +70,7 @@ Educational and research use. Production deployment requires contact.
 Credit for the original documentation.
 
 > Thomas D. Jarvis, JE Horizon LLC (https://jehorizon.com)
+
+Questions or feedback? [Join the JE Horizon Discord][je-horizon-discord].
+
+[je-horizon-discord]: https://discord.gg/PtuHZDv5ju
