@@ -62,3 +62,9 @@ Omega is designed to pair with [haven-blue-suite](../haven-blue-suite) as the co
 ## License
 
 Educational and research use. Production deployment requires contact.
+
+## Attribution
+
+Credit for the original documentation.
+
+> Thomas D. Jarvis, JE Horizon LLC (https://jehorizon.com)
